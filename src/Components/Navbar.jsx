@@ -99,7 +99,7 @@ const Navbar = () => {
 
           {/* Desktop Booking Button */}
           <button
-            type="button"
+            type="submit"
             onClick={openBooking}
             className="hidden md:block bg-orange-500 hover:bg-amber-600 text-white px-6 py-3 rounded-full transition"
           >

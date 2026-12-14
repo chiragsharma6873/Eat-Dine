@@ -5,6 +5,8 @@ import { bookingSteps, bookingTestimonial } from '../data/data'
 import { Star, X } from 'lucide-react'
 
 const BookingProcess = () => {
+  const API_URL = import.meta.env.VITE_API_URL
+
   const [isBookingOpen, setIsBookingOpen] = useState(false)
 
   const [formData, setFormData] = useState({
@@ -17,27 +19,58 @@ const BookingProcess = () => {
   })
 
   const handleChange = (e) => {
-    setFormData({
-      ...formData,
-      [e.target.name]: e.target.value,
-    })
+    const { name, value } = e.target
+
+    setFormData((prev) => ({
+      ...prev,
+      [name]: value,
+    }))
   }
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault()
 
-    console.log('Booking Details:', formData)
-    alert('Your table reservation request has been submitted!')
+    try {
+      const response = await fetch(`${API_URL}/bookings/create`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          name: formData.name.trim(),
+          email: formData.email.trim(),
+          phone: formData.phone.trim(),
+          date: formData.date,
+          time: formData.time,
+          guests: Number(formData.guests),
+        }),
+      })
 
-    setIsBookingOpen(false)
-    setFormData({
-      name: '',
-      email: '',
-      phone: '',
-      date: '',
-      time: '',
-      guests: '2',
-    })
+      const result = await response.json()
+
+      if (!response.ok) {
+        alert(result.message || 'Booking failed!')
+        return
+      }
+
+      alert(
+        `Your reservation has been submitted successfully! Booking ID: ${result.bookingId}`
+      )
+
+      setIsBookingOpen(false)
+
+      setFormData({
+        name: '',
+        email: '',
+        phone: '',
+        date: '',
+        time: '',
+        guests: '2',
+      })
+    } catch (error) {
+      console.error('Booking error:', error)
+      alert('Unable to connect to the server. Please try again.')
+    }
   }
 
   return (
