@@ -35,9 +35,9 @@ const About = () => {
 
           <div className="overflow-hidden rounded-xl">
             <img
-              src="/images/restaurant-story.jpg"
+              src="https://i.pinimg.com/736x/28/5d/a3/285da377af7cda3ed2b46a63d83f637e.jpg"
               alt="EAT & DINE restaurant experience"
-              className="w-full h-[380px] md:h-[520px] object-cover hover:scale-105 transition-transform duration-700"
+              className="w-full h-[320px] md:h-[520px] object-cover hover:scale-105 transition-transform duration-700 rounded-lg"
             />
           </div>
 
