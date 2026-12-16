@@ -21,49 +21,49 @@ export const dishes = [
         id: "01",
         img: "/assets/dish-1.png",
         title: "Paneer Butter Masala",
-        price: "$24"
+        price: "300rs"
     },
     {
         id: "02",
         img: "/assets/dish-2.png",
         title: "Dal Makhani",
-        price: "$22"
+        price: "400rs"
     },
     {
         id: "03",
         img: "/assets/dish-3.png",
         title: "Chana Masala",
-        price: "$16"
+        price: "350rs"
     },
     {
         id: "04",
         img: "/assets/dish-4.png",
         title: "Aloo Gobi",
-        price: "$23"
+        price: "120rs"
     },
     {
         id: "05",
         img: "/assets/dish-5.png",
         title: "Palak Paneer",
-        price: "$15"
+        price: "600rs"
     },
     {
         id: "06",
         img: "/assets/dish-6.png",
         title: "Mixed Vegetable Curry",
-        price: "$29"
+        price: "200rs"
     },
     {
         id: "07",
         img: "/assets/dish-7.png",
         title: "Chole Bhature",
-        price: "$39"
+        price: "110rs"
     },
     {
         id: "08",
         img: "/assets/dish-8.png",
         title: "Jeera Rice",
-        price: "$29"
+        price: "70rs"
     }
 ];
 
@@ -234,8 +234,8 @@ export const sitemapLinks = [
 ];
 
 export const navLinks = [
-    { name: "About", href: "#about" },
-    { name: "Dishes", href: "#dishes" },
-    { name: "Contact", href: "#timing" },
-    { name: "Faq", href: "#faq" },
-];
+  { name: 'About', href: '/about' },
+  { name: 'Dishes', href: '/dishes' },
+  { name: 'Contact', href: '/contact' },
+  { name: 'Faq', href: '/faq' },
+]

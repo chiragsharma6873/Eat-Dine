@@ -1,5 +1,6 @@
 
 import React, { useEffect, useState } from 'react'
+import { NavLink } from 'react-router-dom'
 import { navLinks } from '../data/data'
 import { MenuIcon, XIcon } from 'lucide-react'
 
@@ -86,16 +87,22 @@ const Navbar = () => {
 
           {/* Desktop Links */}
           <div className="hidden md:flex items-center gap-10">
-            {navLinks.map((link) => (
-              <a
-                key={link.name}
-                href={link.href}
-                className="hover:text-orange-500 transition"
-              >
-                {link.name}
-              </a>
-            ))}
-          </div>
+  {navLinks.map((link) => (
+    <NavLink
+      key={link.name}
+      to={link.href}
+      className={({ isActive }) =>
+        `transition duration-300 ${
+          isActive
+            ? 'text-orange-500'
+            : 'text-[#1D1708] hover:text-orange-500'
+        }`
+      }
+    >
+      {link.name}
+    </NavLink>
+  ))}
+</div>
 
           {/* Desktop Booking Button */}
           <button
@@ -152,16 +159,22 @@ const Navbar = () => {
           </div>
 
           <div className="flex flex-col items-start gap-7 font-medium">
-            {navLinks.map((link) => (
-              <a
-                key={link.name}
-                href={link.href}
-                onClick={() => setMobileOpen(false)}
-                className="text-lg hover:text-orange-500 transition"
-              >
-                {link.name}
-              </a>
-            ))}
+           {navLinks.map((link) => (
+  <NavLink
+    key={link.name}
+    to={link.href}
+    onClick={() => setMobileOpen(false)}
+    className={({ isActive }) =>
+      `text-lg transition ${
+        isActive
+          ? 'text-orange-500'
+          : 'text-[#1D1708] hover:text-orange-500'
+      }`
+    }
+  >
+    {link.name}
+  </NavLink>
+))}
 
             <button
               type="button"
