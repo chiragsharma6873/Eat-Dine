@@ -97,7 +97,7 @@ const FAQ = () => {
   }
 
   return (
-    <main className="min-h-screen bg-[#ECE4DA] text-[#1D1708]">
+    <main className="min-h-screen bg-[#ffffff] text-[#1D1708]">
 
       {/* HERO */}
       <section className="px-6 md:px-16 lg:px-24 pt-28 pb-20">

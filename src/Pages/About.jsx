@@ -4,7 +4,7 @@ import { ArrowUpRight, Leaf, Heart, Award, Utensils } from "lucide-react";
 
 const About = () => {
   return (
-    <main className="bg-[#ECE4DA] text-[#1D1708] overflow-hidden">
+    <main className="bg-[#ffffff] text-[#1D1708] overflow-hidden">
 
       {/* HERO SECTION */}
       <section className="min-h-[480px] flex flex-col items-center justify-center text-center px-6 py-24">

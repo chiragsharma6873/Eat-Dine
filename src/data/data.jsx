@@ -221,11 +221,11 @@ export const socialLinks = [
 ];
 
 export const quickLinks = [
-    { name: "Home", href: "#" },
-    { name: "About", href: "#about" },
-    { name: "Menu", href: "#dishes" },
-    { name: "Gallery", href: "#dishes" },
-    { name: "Book a Table", href: "#booking-process" },
+  { label: 'Home', href: '/' },
+  { label: 'About', href: '/about' },
+  { label: 'Dishes', href: '/dishes' },
+  { label: 'Contact', href: '/contact' },
+  { label: 'FAQ', href: '/faq' },
 ];
 
 export const sitemapLinks = [

@@ -207,10 +207,6 @@ export const createReservation = async (req, res) => {
 console.log("INSERT RESULT:", result);
 console.log("NEW BOOKING ID:", result.insertId);
 
-await connection.commit();
-
-
-
         await connection.commit();
 
         return res.status(201).json({
@@ -222,19 +218,18 @@ await connection.commit();
         });
 
     } catch (error) {
-    console.error("BOOKING FETCH ERROR:", error);
-    console.error("API URL:", API_URL);
+    if (connection) {
+        await connection.rollback();
+    }
 
-    alert("Unable to connect to the server. Please check the console.");
+    console.error("Booking error:", error);
 
-        console.error("Booking error:", error);
+    return res.status(500).json({
+        success: false,
+        message: "Unable to create your reservation."
+    });
 
-        return res.status(500).json({
-            success: false,
-            message: "Unable to create your reservation."
-        });
 
     } finally {
-        if (connection) connection.release();
-    }
-};
+    if (connection) connection.release()
+    }}

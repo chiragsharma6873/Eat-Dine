@@ -69,7 +69,7 @@ const Contact = () => {
   ]
 
   return (
-    <main className="bg-[#ECE4DA] text-[#1D1708] min-h-screen">
+    <main className="bg-[#ffffff] text-[#1D1708] min-h-screen">
 
       {/* HERO SECTION */}
       <section className="px-6 md:px-16 lg:px-24 pt-28 pb-20">

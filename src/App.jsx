@@ -27,6 +27,7 @@ const App = () => {
     <DotRingCursor/>
     <LenisScroll/>
      <Navbar/>
+    
 
      <Routes>
         <Route
