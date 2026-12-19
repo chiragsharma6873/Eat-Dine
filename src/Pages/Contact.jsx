@@ -45,19 +45,19 @@ const Contact = () => {
     {
       icon: MapPin,
       title: 'Visit Us',
-      detail: 'Add your restaurant address here',
+      detail: 'Eat&Dine Near Connaught Place A block',
       sub: 'We would love to welcome you',
     },
     {
       icon: Phone,
       title: 'Call Us',
-      detail: '+91 XXXXX XXXXX',
+      detail: '+91 677-584-3473',
       sub: 'Available during restaurant hours',
     },
     {
       icon: Mail,
       title: 'Email Us',
-      detail: 'hello@eatanddine.com',
+      detail: 'Eat&dine@gmail.com',
       sub: 'We usually respond within 24 hours',
     },
     {

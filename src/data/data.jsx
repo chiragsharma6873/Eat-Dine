@@ -43,19 +43,19 @@ export const dishes = [
     },
     {
         id: "05",
-        img: "/assets/dish-5.png",
+        img: "/assets/palak.png",
         title: "Palak Paneer",
         price: "600rs"
     },
     {
         id: "06",
-        img: "/assets/dish-6.png",
-        title: "Mixed Vegetable Curry",
-        price: "200rs"
+        img: "/assets/pav bhaji1.jpg",
+        title: "Pav Bhaji",
+        price: "150rs"
     },
     {
         id: "07",
-        img: "/assets/dish-7.png",
+        img: "/assets/chole-bhature.jpg",
         title: "Chole Bhature",
         price: "110rs"
     },
