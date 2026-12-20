@@ -17,6 +17,8 @@ import NewDishes from './Pages/NewDishes'
 import Contact from './Pages/Contact'
 import FaqData from './Pages/FaqData'
 import { BrowserRouter,Routes,Route } from 'react-router-dom'
+import Review from "./Pages/Review";
+import QRCodeGenerator from "./Pages/QRCodeGenerator";
 
 
 
@@ -50,6 +52,9 @@ const App = () => {
         <Route path="/dishes" element={<Dishes />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/Faq" element={<FaqData />} />
+        <Route path="/review" element={<Review />} />
+        <Route path="/qr-generator" element={<QRCodeGenerator />}
+/>
       </Routes>
 
      <Footer/>

@@ -2,7 +2,9 @@
 import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
+
 import bookingRoutes from "./routes/bookingRoutes.js";
+import reviewRoutes from "./routes/reviewRoutes.js";
 
 dotenv.config();
 
@@ -16,9 +18,8 @@ const corsOptions = {
     optionsSuccessStatus: 204
 };
 
-// IMPORTANT: CORS must come before your routes
+// Middleware
 app.use(cors(corsOptions));
-
 app.use(express.json());
 
 // Test API
@@ -26,9 +27,13 @@ app.get("/", (req, res) => {
     res.send("EAT & DINE API is running!");
 });
 
-// Booking routes
+// Existing booking routes
 app.use("/api/bookings", bookingRoutes);
 
+// New review routes
+app.use("/api/reviews", reviewRoutes);
+
+// Start server
 const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
